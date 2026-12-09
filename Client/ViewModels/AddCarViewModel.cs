@@ -1,10 +1,8 @@
-using System;
 using System.Threading.Tasks;
-using Client.Interfaces;
-using Client.Models;
-using Client.Services;
-using CommunityToolkit.Mvvm.ComponentModel;
+using AutoMapper;
 using CommunityToolkit.Mvvm.Input;
+using Core.Entities;
+using Core.Interfaces;
 
 namespace Client.ViewModels;
 
@@ -32,12 +30,12 @@ public partial class AddCarViewModel : ViewModelBase
     private async Task Save()
     {
         // Behöver eventuellt göra validering här...
-        Car car = new()
-        {
-            //mappning här
-        };
+        // Car car = new()
+        // {
+        //     //mappning här
+        // };
 
-        await _repo.Add(car);
+        // await _repo.Add(car);
 
         ClearData();
     }

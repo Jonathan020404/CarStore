@@ -9,6 +9,7 @@ public class TransactionConfiguration : IEntityTypeConfiguration<Transaction>
     public void Configure(EntityTypeBuilder<Transaction> builder)
     {
         builder.ToTable("transactions");
+
         builder
             .Property(c => c.CustomerId)
             .HasColumnName("customer_id");
@@ -33,9 +34,13 @@ public class TransactionConfiguration : IEntityTypeConfiguration<Transaction>
             .OnDelete(DeleteBehavior.Restrict);
 
         builder
-        .Property(c => c.Price)
-        .HasColumnName("price")
-        .HasPrecision(10, 2);
+            .Property(c => c.Price)
+            .HasColumnName("price")
+            .HasPrecision(18, 2);
+    
+        builder.ToTable(c => c.HasCheckConstraint(
+            "CK_Transaction_Price_NonNegative",
+            "price >= 0"));
 
         builder.HasKey(c => new { c.CustomerId, c.CarId });
         builder.HasOne(c => c.Customer)
@@ -43,7 +48,7 @@ public class TransactionConfiguration : IEntityTypeConfiguration<Transaction>
                 .HasForeignKey(f => f.CustomerId)
                 .OnDelete(DeleteBehavior.Restrict);
         builder.HasOne(c => c.Car)
-                .WithMany()
+                .WithMany(o => o.Transactions)
                 .HasForeignKey(f => f.CarId)
                 .OnDelete(DeleteBehavior.Restrict);
     }
