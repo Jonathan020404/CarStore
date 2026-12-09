@@ -9,7 +9,7 @@ namespace Core.Entities
     {
         public required string Code { get; set; }
         public int CityId { get; set; }
-        public City City { get; set; } = null!;
+        public required City City { get; set; }
         public List<Address> Addresses { get; set; } = [];
     }
 }
