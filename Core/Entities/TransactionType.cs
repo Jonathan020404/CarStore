@@ -7,6 +7,6 @@ namespace Core.Entities
 {
     public class TransactionType : BaseEntity
     {
-        public bool Purchase { get; set; }
+        public required string Name { get; set; }
     }
 }
