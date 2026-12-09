@@ -8,6 +8,8 @@ namespace Core.Entities
     public class PostalCode : BaseEntity
     {
         public required string Code { get; set; }
-        public required City City {get; set;}
+        public int CityId { get; set; }
+        public required City City { get; set; }
+        public List<Address> Addresses { get; set; } = [];
     }
 }
