@@ -2,9 +2,9 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Markup.Xaml;
 
-namespace CarStore.Client.Views;
+namespace Client.Views;
 
-public partial class CarsView : Window
+public partial class CarsView : UserControl
 {
     public CarsView()
     {

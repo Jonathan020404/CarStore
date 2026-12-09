@@ -1,8 +1,8 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace CarStore.ViewModels;
+namespace Client.ViewModels;
 
-public abstract class ViewModelBase : ObservableObject
+public partial class ViewModelBase : ObservableObject
 {
     [ObservableProperty]
     public partial string PageTitle { get; set; } = "";
