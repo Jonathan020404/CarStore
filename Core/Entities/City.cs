@@ -1,8 +1,8 @@
 using System.Diagnostics.Contracts;
 
-namespace Core.Enteties;
+namespace Core.Entities;
 
 public class City : BaseEntity
 {
-    public required string CityName {get; set;}
+    public required string CityName { get; set; }
 }

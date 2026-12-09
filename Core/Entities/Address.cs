@@ -1,10 +1,9 @@
-using Core.Enteties;
 
-namespace Core.Enteties;
+namespace Core.Entities;
 
 public class Address : BaseEntity
 {
-    public required string AddressLine {get; set;}
-    public required PostalCode PostalCode {get; set;}
+    public required string AddressLine { get; set; }
+    public required PostalCode PostalCode { get; set; }
 
 }

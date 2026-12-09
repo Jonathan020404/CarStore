@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace Core.Enteties
+namespace Core.Entities
 {
     public class PostalCode : BaseEntity
     {
         public required string Code { get; set; }
-        public required City City {get; set;}
+        public required City City { get; set; }
     }
 }
