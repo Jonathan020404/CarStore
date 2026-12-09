@@ -1,5 +1,3 @@
-using Core.Enteties;
-
 namespace Core.Entities;
 
 public class Car : BaseEntity

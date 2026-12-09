@@ -1,6 +1,5 @@
-using System.Diagnostics.Contracts;
 
-namespace Core.Enteties;
+namespace Core.Entities;
 
 public class City : BaseEntity
 {

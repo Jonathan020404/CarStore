@@ -1,3 +1,5 @@
+using Core.Entities;
+using Infrastructure.Configuration;
 using Microsoft.EntityFrameworkCore;
 
 namespace Infrastructure.Data;
@@ -13,7 +15,7 @@ public class CarStoreDbContext(DbContextOptions options) : DbContext(options)
     public DbSet<Manufacturer> Manufacturers { get; set; }
     public DbSet<Model> Models { get; set; }
     public DbSet<FuelType> FuelTypes { get; set; }
-    public DbSet<Transasction> Transasctions { get; set; }
+    public DbSet<Transaction> Transasctions { get; set; }
     public DbSet<TransactionType> TransactionTypes { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
