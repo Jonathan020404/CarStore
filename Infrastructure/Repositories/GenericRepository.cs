@@ -1,4 +1,6 @@
 using Core.Entities;
+using Core.Interfaces;
+using Core.InterFaces;
 using Infrastructure.Data;
 
 namespace Infrastructure.Repositories;

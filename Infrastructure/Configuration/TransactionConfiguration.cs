@@ -8,6 +8,17 @@ public class TransactionConfiguration : IEntityTypeConfiguration<Transaction>
 {
     public void Configure(EntityTypeBuilder<Transaction> builder)
     {
-        throw new NotImplementedException();
+        builder.ToTable("addresses");
+
+        builder.Property(a => a.Id).HasColumnName("id");
+
+        builder.Property(a => a.AddressLine)
+            .HasColumnName("addressline")
+            .HasMaxLength(80)
+            .IsUnicode(false)
+            .IsRequired();
+
+        builder.Property(a => a.PostalCodeId)
+            .HasColumnName("postalcode_id");
     }
 }
