@@ -1,3 +1,5 @@
+using System.Runtime.InteropServices;
+
 namespace Core.Entities;
 
 public class Customer : BaseEntity

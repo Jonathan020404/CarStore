@@ -8,5 +8,6 @@ namespace Core.Entities
     public class TransactionType : BaseEntity
     {
         public required string Name { get; set; }
+        public List<Transaction> Transactions { get; set; } = [];
     }
 }

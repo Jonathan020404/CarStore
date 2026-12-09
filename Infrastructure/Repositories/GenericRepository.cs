@@ -1,7 +1,7 @@
 using Core.Entities;
 using Core.Interfaces;
-using Core.InterFaces;
 using Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace Infrastructure.Repositories;
 

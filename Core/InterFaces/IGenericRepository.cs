@@ -5,16 +5,16 @@ using System.Reflection.Metadata;
 using System.Threading.Tasks;
 using Core.Entities;
 
-namespace Core.InterFaces
+namespace Core.Interfaces
 {
     public interface IGenericRepository<T> where T : BaseEntity
     {
-        void Add(T Enteties);
-        void Delete(T Enteties);
+        void Add(T entity);
+        void Delete(T entity);
         Task<IReadOnlyList<T>> ListAllAsync();
-        Task<IReadOnlyList<T>> ListAsync(ISpecifications<T> spec);
-        Task<T?> FindIdByAsync(int Id);
-        void Update(T Enteties);
+        Task<IReadOnlyList<T>> ListAsync(ISpecification<T> spec);
+        Task<T?> FindByIdAsync(int id);
+        void Update(T entity);
         Task<bool> SaveAllAsync();
     }
 }
