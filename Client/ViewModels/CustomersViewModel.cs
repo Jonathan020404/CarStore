@@ -1,6 +1,6 @@
 namespace CarStore.ViewModels;
 
-public class CustomersViewModel : ViewModelBase
+public partial class CustomersViewModel : ViewModelBase
 {
     
 }
