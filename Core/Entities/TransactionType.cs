@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace Core.Enteties
+namespace Core.Entities
 {
     public class TransactionType : BaseEntity
     {
-        public bool Purchase {get; set;}
+        public required string Name { get; set; }
     }
 }
