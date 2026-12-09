@@ -1,6 +1,6 @@
 namespace CarStore.Interfaces;
 
-public class ICustomerService
+public interface ICustomerService
 {
     
 }

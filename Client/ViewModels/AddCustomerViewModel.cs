@@ -1,6 +1,6 @@
 namespace CarStore.ViewModels;
 
-public class AddCustomerViewModel
+public class AddCustomerViewModel : ViewModelBase
 {
     
 }
