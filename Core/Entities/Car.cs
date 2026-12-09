@@ -16,5 +16,5 @@ public class Car : BaseEntity
     public required Model Model { get; set; }
     public FuelType? FuelType { get; set; }
     public CarType? CarType { get; set; }
-    public Transaction? Transaction { get; set; }
+    public List<Transaction> Transaction { get; set; } = [];
 }
