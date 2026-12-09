@@ -2,7 +2,7 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Markup.Xaml;
 
-namespace CarStore.Views;
+namespace Client.Views;
 
 public partial class CustomersView : UserControl
 {

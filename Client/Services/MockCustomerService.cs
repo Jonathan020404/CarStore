@@ -1,4 +1,4 @@
-namespace CarStore.Services;
+namespace Client.Services;
 
 public class MockCustomerService
 {
