@@ -1,0 +1,47 @@
+[
+  {
+    "firstName": "Bert",
+    "lastName": "Karlsson",
+    "email": "bert.karlsson@mail.com",
+    "phone": 701234567,
+    "address": {
+      "addressLine": "Storgatan 12",
+      "postalCode": {
+        "code": "411 19",
+        "city": {
+          "cityName": "Göteborg"
+        }
+      }
+    }
+  },
+  {
+    "firstName": "Johan",
+    "lastName": "Falk",
+    "email": "johan.falk@mail.com",
+    "phone": 704443322,
+    "address": {
+      "addressLine": "Grötgatan 8",
+      "postalCode": {
+        "code": "412 11",
+        "city": {
+          "cityName": "Mölndal"
+        }
+      }
+    }
+  },
+  {
+    "firstName": "Göran",
+    "lastName": "Persson",
+    "email": "goran.persson@mail.com",
+    "phone": 721112233,
+    "address": {
+      "addressLine": "Kokosbollgatan 5",
+      "postalCode": {
+        "code": "413 12",
+        "city": {
+          "cityName": "Kungsbacka"
+        }
+      }
+    }
+  }
+]

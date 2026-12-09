@@ -6,7 +6,16 @@ using Core.InterFaces;
 namespace Client.Services;
 
 public class MockCustomerRepository : IGenericRepository<Customer>
+
 {
+    private readonly List<Customer> _customers = [];
+
+    public MockCustomerRepository()
+    {
+        var goteborg = new City { Id = 1, CityName = "Göteborg" };
+        var postal
+    }
+    
     public void Add(Customer Enteties)
     {
         throw new System.NotImplementedException();
