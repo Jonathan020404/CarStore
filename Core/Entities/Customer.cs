@@ -1,4 +1,6 @@
-namespace Core.Enteties;
+using Core.Entities;
+
+namespace Core.Entities;
 
 public class Customer: BaseEntity
 {

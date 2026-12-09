@@ -1,6 +1,6 @@
-using Core.Enteties;
+using Core.Entities;
 
-namespace Core.Enteties;
+namespace Core.Entities;
 
 public class Address : BaseEntity
 {
