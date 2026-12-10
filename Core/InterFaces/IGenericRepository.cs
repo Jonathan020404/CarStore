@@ -1,15 +1,16 @@
 
 using Core.Entities;
 
-namespace Core.Interfaces;
-
-public interface IGenericRepository<T> where T : BaseEntity
+namespace Core.Interfaces
 {
-    void Add(T Enteties);
-    void Delete(T Enteties);
-    Task<IReadOnlyList<T>> ListAllAsync();
-    Task<IReadOnlyList<T>> ListAsync(ISpecification<T> spec);
-    Task<T?> FindIdByAsync(int Id);
-    void Update(T Enteties);
-    Task<bool> SaveAllAsync();
+    public interface IGenericRepository<T> where T : BaseEntity
+    {
+        void Add(T entity);
+        void Delete(T entity);
+        Task<IReadOnlyList<T>> ListAllAsync();
+        Task<IReadOnlyList<T>> ListAsync(ISpecification<T> spec);
+        Task<T?> FindByIdAsync(int id);
+        void Update(T entity);
+        Task<bool> SaveAllAsync();
+    }
 }

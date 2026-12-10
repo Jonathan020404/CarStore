@@ -9,23 +9,28 @@ public class ModelConfiguration : IEntityTypeConfiguration<Model>
 {
     public void Configure(EntityTypeBuilder<Model> builder)
     {
-       builder.ToTable("model");
+        builder.ToTable("models");
+
         builder.Property(m => m.Id)
             .HasColumnName("id");
+
         builder.Property(m => m.ModelName)
-            .HasColumnName("modelName")
+            .HasColumnName("modelname")
             .IsRequired()
             .HasMaxLength(30)
             .IsUnicode(false);
+
         builder
-        .Property(m => m.ManufacturerId)
-        .HasColumnName("manufacturerId");
+            .Property(m => m.ManufacturerId)
+            .HasColumnName("manufacturer_id");
+        
         builder.HasIndex(m => m.ModelName).IsUnique();
+        
         builder
-                    .HasMany(c => c.Cars)
-                    .WithOne(a => a.Model)
-                    .HasForeignKey(f => f.ModelId)
-                    .IsRequired()
-                    .OnDelete(DeleteBehavior.Restrict);
+            .HasMany(c => c.Cars)
+            .WithOne(a => a.Model)
+            .HasForeignKey(f => f.ModelId)
+            .IsRequired()
+            .OnDelete(DeleteBehavior.Restrict);
     }
 }
