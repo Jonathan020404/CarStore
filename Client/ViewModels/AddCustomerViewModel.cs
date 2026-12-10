@@ -1,3 +1,4 @@
+using System;
 using System.Collections.ObjectModel;
 using System.Threading.Tasks;
 using Client.DTOs;
@@ -57,11 +58,24 @@ public partial class AddCustomerViewModel : ViewModelBase
             LastName = LastName,
             Email = Email,
             Phone = Phone,
-            Address = new() { AddressLine = AddressLine, PostalCode = new() { Code = PostalCode, City = new() { CityName = City } } }
+            Address = new()
+            {
+                AddressLine = AddressLine,
+                PostalCode = new()
+                {
+                    Code = PostalCode,
+                    City = new() { CityName = City },
+                },
+            },
         };
 
         /*await*/
         _repo!.Add(customer);
+
+        if (await _repo.SaveAllAsync())
+        {
+            Console.WriteLine("Saved");
+        }
 
         ClearData();
     }
