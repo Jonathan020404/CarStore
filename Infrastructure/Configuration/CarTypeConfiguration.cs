@@ -9,19 +9,22 @@ public class CarTypeConfiguration : IEntityTypeConfiguration<CarType>
 {
     public void Configure(EntityTypeBuilder<CarType> builder)
     {
-        builder.ToTable("carType");
+        builder.ToTable("cartypes");
+
         builder.Property(ct => ct.Id)
             .HasColumnName("id");
+
         builder.Property(ct => ct.Name)
-            .HasColumnName("carTypeName")
+            .HasColumnName("cartypename")
             .IsRequired()
             .HasMaxLength(10)
             .IsUnicode(false);
+
         builder
-                  .HasMany(c => c.Cars)
-                  .WithOne(a => a.CarType)
-                  .HasForeignKey(f => f.CarTypeId)
-                  .IsRequired()
-                  .OnDelete(DeleteBehavior.Restrict);
+            .HasMany(c => c.Cars)
+            .WithOne(a => a.CarType)
+            .HasForeignKey(f => f.CarTypeId)
+            .IsRequired()
+            .OnDelete(DeleteBehavior.Restrict);
     }
 }

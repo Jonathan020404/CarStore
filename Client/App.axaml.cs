@@ -4,7 +4,6 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 using Client.Helpers;
-using Client.Shared;
 using Client.ViewModels;
 using Client.Views;
 using Infrastructure.Data;
@@ -32,14 +31,14 @@ public partial class App : Application
         collection.AddAutoMapper(config =>
         {
             config.LicenseKey = "insertlicensekeyhere";
-            config.AddProfile<MappingProfiles>();
+            //config.AddProfile<MappingProfiles>();
         });
 
         var builder = Host.CreateApplicationBuilder();
         builder.Configuration.AddUserSecrets(Assembly.GetExecutingAssembly());
         var connectionString = builder.Configuration.GetConnectionString("pgsql");
 
-        collection.AddDbContext<RunStoreDbContext>(options =>
+        collection.AddDbContext<CarStoreDbContext>(options =>
         {
             options.UseNpgsql(connectionString);
             options.LogTo(Console.WriteLine, LogLevel.Information);
@@ -48,18 +47,17 @@ public partial class App : Application
         var serviceProvider = collection.BuildServiceProvider();
         var vm = serviceProvider.GetRequiredService<MainWindowViewModel>();
 
-        /*var context = serviceProvider.GetRequiredService<RunStoreDbContext>();
+        var context = serviceProvider.GetRequiredService<CarStoreDbContext>();
 
         try
         {
             context.Database.Migrate();
-            SeedData.AddData(context);
         }
         catch (Exception ex)
         {
             Console.WriteLine(ex.Message);
             throw;
-        }*/
+        }
 
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {
