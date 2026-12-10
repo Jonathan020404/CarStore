@@ -8,6 +8,7 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using Core.Entities;
 using Client.Extensions;
 using Core.Interfaces;
+using Core.Specification;
 
 
 namespace Client.ViewModels;
@@ -42,7 +43,7 @@ public partial class CustomersViewModel : ViewModelBase
         {
             if (_repo is not null)
             {
-                var entities = await _repo.ListAllAsync();
+                var entities = await _repo.ListAsync(new CustomerSpecification(null, null));
 
                 var customers = entities.Select(c => c.MapTo()).ToList();
                 Customers = new ObservableCollection<CustomersListDTO>(customers);
