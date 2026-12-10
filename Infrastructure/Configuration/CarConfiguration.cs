@@ -57,11 +57,11 @@ public class CarConfiguration : IEntityTypeConfiguration<Car>
         builder
             .Property(c => c.FuelTypeId)
             .HasColumnName("fueltype_id");
-        
+
         builder
             .Property(c => c.CarTypeId)
             .HasColumnName("cartype_id");
-        
+
         builder.ToTable(c => c.HasCheckConstraint(
             "CK_Car_Salesprice_NonNegative",
             "salesprice >= 0"));

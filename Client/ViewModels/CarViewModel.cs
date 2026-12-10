@@ -1,10 +1,13 @@
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.Linq;
 using System.Threading.Tasks;
 using AutoMapper;
 using Client.DTOs;
+using Client.Extensions;
 using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 using Core.Entities;
 using Core.Interfaces;
 using Core.Specification;
@@ -18,6 +21,9 @@ public partial class CarsViewModel : ViewModelBase
 
     [ObservableProperty]
     public partial ObservableCollection<CarsListDto> Cars { get; set; } = [];
+
+    [ObservableProperty]
+    public partial string SearchValue { get; set; } = string.Empty;
 
     public CarsViewModel()
     {
@@ -37,17 +43,25 @@ public partial class CarsViewModel : ViewModelBase
         await LoadCars();
     }
 
-    private async Task LoadCars()
+    [RelayCommand]
+    private async Task Search()
+    {
+        await LoadCars();
+    }
+
+    public async Task LoadCars()
     {
         try
         {
             if (_repo is not null)
             {
-                var entities = await _repo.ListAsync(new CarSpecification());
+                var entities = await _repo.ListAsync(new CarSpecification(SearchValue, null));
 
-                var cars = _mapper!.Map<List<CarsListDto>>(entities);
+                //var cars = CarMapping.MapTo(entities);
 
-                Cars = new ObservableCollection<CarsListDto>(cars);
+                Cars = new ObservableCollection<CarsListDto>(
+                    entities.Select(c => c.MapTo()).ToList()
+                );
             }
         }
         catch (Exception ex)

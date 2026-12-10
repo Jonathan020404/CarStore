@@ -1,4 +1,4 @@
--- Active: 1794991687716@@127.0.0.1@5432@carstoredb
+-- Active: 1795596970944@@127.0.0.1@5432@carstoredb
 INSERT INTO cities (cityname )
 VALUES ('Göteborg'),('Mölndal'),('Kungälv');
 
