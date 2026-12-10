@@ -3,7 +3,7 @@
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
-    <UserSecretsId>415e659d-0629-4101-88bc-33ad52a36da1</UserSecretsId>
+   <UserSecretsId>0ec354d8-a480-41e4-845d-08d8edea4923</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
