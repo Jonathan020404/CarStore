@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using Client.DTOs;
 using Client.Extensions;
 using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 using Core.Entities;
 using Core.Interfaces;
 using Core.Specification;
@@ -18,6 +19,9 @@ public partial class CustomersViewModel : ViewModelBase
 
     [ObservableProperty]
     public partial ObservableCollection<CustomersListDTO> Customers { get; set; } = [];
+
+    [ObservableProperty]
+    public partial bool ShowDialog { get; set; }
 
     public CustomersViewModel()
     {
@@ -34,6 +38,18 @@ public partial class CustomersViewModel : ViewModelBase
     private async void Init()
     {
         await LoadCustomers();
+    }
+
+    [RelayCommand]
+    private void Ok()
+    {
+        ShowDialog = false;
+    }
+
+    [RelayCommand]
+    private void ShowTransaction()
+    {
+        ShowDialog = true;
     }
 
     private async Task LoadCustomers()

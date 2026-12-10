@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+using Core.Entities;
+
 namespace Client.DTOs;
 
 public class CustomersListDTO
@@ -10,4 +13,5 @@ public class CustomersListDTO
     public required string Address { get; set; }
     public required string PostalCode { get; set; }
     public required string City { get; set; }
+    public List<Transaction>? Transactions { get; set; }
 }

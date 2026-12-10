@@ -30,6 +30,7 @@
         <Label Grid.Column="5" Content="Adress" />
         <Label Grid.Column="6" Content="Postnummer" />
         <Label Grid.Column="7" Content="Ort" />
+        <Label Grid.Column="8" Content="Bilinformation" />
       </Grid>
     </Border>
     <ItemsControl ItemsSource="{Binding Customers}" Margin="0 10 0 0">
@@ -44,10 +45,12 @@
             <Label Grid.Column="5" Content="{Binding Address}" />
             <Label Grid.Column="6" Content="{Binding PostalCode}" />
             <Label Grid.Column="7" Content="{Binding City}" />
+            <Button Grid.Column="8" Classes="icon-edit" Command="{Binding $parent[Window].((vm:MainWindowViewModel)DataContext).GoToCarInformationCommand}" CommandParameter="{Binding Id}"  HorizontalAlignment="Center" Content="&#xe112;" />
           </Grid>
         </DataTemplate>
       </ItemsControl.ItemTemplate>
     </ItemsControl>
+
 
   </StackPanel>
 </UserControl>

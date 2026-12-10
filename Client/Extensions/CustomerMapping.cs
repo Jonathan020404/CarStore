@@ -1,3 +1,4 @@
+using System.Linq;
 using Client.DTOs;
 using Core.Entities;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
@@ -17,7 +18,8 @@ public static class CustomerMapping
             Phone = customer.Phone,
             Address = customer.Address.AddressLine,
             PostalCode = customer.Address.PostalCode.Code,
-            City = customer.Address.PostalCode.City.CityName
+            City = customer.Address.PostalCode.City.CityName,
+            Transactions = customer.Transactions,
         };
     }
 }
