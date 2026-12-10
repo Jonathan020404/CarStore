@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace CarStore.DTOs;
+namespace Client.DTOs;
 
 public class CustomerCardDTO
 {

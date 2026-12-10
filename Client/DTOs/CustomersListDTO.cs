@@ -1,4 +1,4 @@
-namespace CarStore.DTOs;
+namespace Client.DTOs;
 
 public class CustomersListDTO
 {

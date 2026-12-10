@@ -1,14 +1,13 @@
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
-using System.Linq;
 using System.Threading.Tasks;
 using AutoMapper;
 using Client.DTOs;
 using CommunityToolkit.Mvvm.ComponentModel;
 using Core.Entities;
 using Core.Interfaces;
-using Core.Specifications;
+using Core.Specification;
 
 namespace Client.ViewModels;
 

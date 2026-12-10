@@ -1,4 +1,4 @@
-namespace CarStore.ViewModels;
+namespace Client.ViewModels;
 
 public partial class AddCustomerViewModel : ViewModelBase
 {

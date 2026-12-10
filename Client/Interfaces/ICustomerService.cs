@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using CarStore.DTOs;
+using Client.DTOs;
 
-namespace CarStore.Interfaces;
+namespace Client.Interfaces;
 
 public interface ICustomerService
 {
