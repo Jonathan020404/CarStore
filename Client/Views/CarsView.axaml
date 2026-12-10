@@ -24,6 +24,13 @@
       </TextBox.KeyBindings>
     </TextBox>
 
+    <Button HorizontalAlignment="Left" Classes="form" Margin="10" MaxWidth="300" Command="{Binding $parent[Window].((vm:MainWindowViewModel)DataContext).GoToAddCarCommand}">
+      <StackPanel Orientation="Horizontal">
+        <Label FontFamily="{DynamicResource IconFont}" Content="&#xe3d4;" Padding="0 5 5 0"/>
+        <Label Content="Lägg till bil"/>
+      </StackPanel>
+    </Button>
+
     <Border BorderBrush="White" BorderThickness="0 0 0 1" Padding="0 50 0 5">
       <Grid ColumnDefinitions="150,150,300,150,300,*">
         <Label Grid.Column="0" Content="RegNr"/>

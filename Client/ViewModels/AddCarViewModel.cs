@@ -51,7 +51,7 @@ public partial class AddCarViewModel : ViewModelBase
     }
 
     [RelayCommand]
-    private void Save()
+    private async Task Save()
     {
         try
         {
@@ -68,9 +68,17 @@ public partial class AddCarViewModel : ViewModelBase
                     },
                     Year = Year,
                     Color = Color,
+                    CarTypeId = 1,
+                    FuelTypeId = 1,
+                    Doors = 4,
                 };
 
                 _repo.Add(car);
+
+                if (await _repo.SaveAllAsync())
+                {
+                    Console.WriteLine("Saved");
+                }
 
                 ClearData();
             }

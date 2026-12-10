@@ -19,7 +19,7 @@
                 <Grid RowDefinitions="*,Auto">
                     <StackPanel Grid.Row="0" Spacing="10">
                         <StackPanel Orientation="Horizontal" Spacing="20">
-                            <TextBlock VerticalAlignment="Center" Text="CarStore" FontSize="20" Foreground="{DynamicResource ForegroundColor}" />
+                            <TextBlock VerticalAlignment="Center" Text="Used Cars Store" FontSize="30" Margin="10 10 10 10" Foreground="{DynamicResource ForegroundColor}" />
                         </StackPanel>
                         <Button Command="{Binding GoToHomeCommand}" >
                             <StackPanel Orientation="Horizontal" Spacing="10
@@ -40,6 +40,7 @@
                                 <Label Content="Kunder" />
                             </StackPanel>
                         </Button>
+
                     </StackPanel>
                 </Grid>
             </Border>
