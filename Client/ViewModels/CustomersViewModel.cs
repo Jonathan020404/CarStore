@@ -6,8 +6,9 @@ using System.Threading.Tasks;
 using Client.DTOs;
 using CommunityToolkit.Mvvm.ComponentModel;
 using Core.Entities;
-using Core.InterFaces;
 using Client.Extensions;
+using Core.Interfaces;
+
 
 namespace Client.ViewModels;
 
