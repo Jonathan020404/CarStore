@@ -18,10 +18,10 @@ public class CarConfiguration
         .IsRequired()
             .HasMaxLength(15)
             .IsUnicode(false);
-        builder.HasIndex(c => c.RegNumber).IsUnique();¨
-         builder
-            .Property(c => c.Year)
-            .HasColumnName("year");
+        builder.HasIndex(c => c.RegNumber).IsUnique();
+        builder
+           .Property(c => c.Year)
+           .HasColumnName("year");
         builder.Property(c => c.Color)
         .HasColumnName("color")
         .HasMaxLength(10)
