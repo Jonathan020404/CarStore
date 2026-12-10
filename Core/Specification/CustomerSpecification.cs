@@ -1,13 +1,14 @@
-
 using Core.Entities;
 
 namespace Core.Specification;
 
 public class CustomerSpecification : BaseSpecification<Customer>
 {
-    public CustomerSpecification(string? searchValue, string? sort) : base(x =>
-        string.IsNullOrWhiteSpace(searchValue) || x.Email.ToLower().Contains(searchValue.ToLower())
-    )
+    public CustomerSpecification(string? searchValue, string? sort)
+        : base(x =>
+            string.IsNullOrWhiteSpace(searchValue)
+            || x.Id.ToString().Contains(searchValue.ToLower())
+        )
     {
         switch (sort)
         {
@@ -22,6 +23,8 @@ public class CustomerSpecification : BaseSpecification<Customer>
                 break;
         }
 
-        AddInclude("Addresses.PostalCode.City");
+        AddInclude("Address.PostalCode.City");
+        AddInclude("Transactions.Car.Model.Manufacturer");
+        AddInclude("Transactions.TransactionType");
     }
 }
