@@ -28,13 +28,13 @@
       <ItemsControl.ItemTemplate>
         <DataTemplate>
           <Grid ColumnDefinitions="100,150,150,300,150,300,*">
-            <Label Grid.Column="0" Content="{Binding }" />
-            <Label Grid.Column="1" Content="{Binding }" />
-            <Label Grid.Column="2" Content="{Binding }" />
-            <Label Grid.Column="3" Content="{Binding }" />
-            <Label Grid.Column="4" Content="{Binding }" />
-            <Label Grid.Column="5" Content="{Binding }" />
-            <Label Grid.Column="6" Content="{Binding }" />
+            <Label Grid.Column="0" Content="{Binding Id}" />
+            <Label Grid.Column="1" Content="{Binding RegNumber}" />
+            <Label Grid.Column="2" Content="{Binding Manifacturer}" />
+            <Label Grid.Column="3" Content="{Binding Model}" />
+            <Label Grid.Column="4" Content="{Binding Year}" />
+            <Label Grid.Column="5" Content="{Binding Color}" />
+            <Label Grid.Column="6" Content="{Binding SalesPrice}" />
             <Label Grid.Column="7" Content="{Binding }" />
           </Grid>
         </DataTemplate>

@@ -1,8 +1,6 @@
 using System;
 using System.Threading.Tasks;
 using Client.Interfaces;
-using Client.Models;
-using Client.Services;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
