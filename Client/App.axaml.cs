@@ -30,7 +30,8 @@ public partial class App : Application
         collection.AddLogging();
         collection.AddAutoMapper(config =>
         {
-            config.LicenseKey = "insertlicensekeyhere";
+            config.LicenseKey =
+                "eyJhbGciOiJSUzI1NiIsImtpZCI6Ikx1Y2t5UGVubnlTb2Z0d2FyZUxpY2Vuc2VLZXkvYmJiMTNhY2I1OTkwNGQ4OWI0Y2IxYzg1ZjA4OGNjZjkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2x1Y2t5cGVubnlzb2Z0d2FyZS5jb20iLCJhdWQiOiJMdWNreVBlbm55U29mdHdhcmUiLCJleHAiOiIxODMwMzg0MDAwIiwiaWF0IjoiMTc5NjI4NTI5OCIsImFjY291bnRfaWQiOiIwMWEyM2FmMTcxZDM3ZTQ3YmEyMzk4YzUxZWYzY2FiOSIsImN1c3RvbWVyX2lkIjoiMDFhMjNhZjE3MWQzN2U0N2JhMjM5OGM1MWVmM2NhYjkiLCJzdWJfaWQiOiItIiwiZWRpdGlvbiI6IjAiLCJ0eXBlIjoiMiIsInRlcm1fZW5kIjoiMTgyNzc5MjAwMCJ9.dDyXEdGXcPQ9r8XaV6XvllGPQYnergk55flpmEqncQiXX1KWVda-XbgaV8-Dj1N1u6wluGS5eACuLCothDXx2hMCQjhRkqKVwBvrPkMNK1CKJMce8vRJApjpCks_25TwFYXDDNK1q-UHEvokjSV9e3rzL0WxMpEwEa4ZeffOXzaFaYJNw0RHBxL6NdsjLobF0uPiWrCABFTphYB9xZi-DKlWPWQo8r5mvE1tmrJrC_pTGa5Lg5mpoeDCUOtH6X4Spn3Kwenq0EFkLq8iU1Z948E_rwd8vIjHmG13cE1q-s33gw1URWeitL5ieN71tbt40mqe0cYJxH8eMUyXnCAatg";
             //config.AddProfile<MappingProfiles>();
         });
 

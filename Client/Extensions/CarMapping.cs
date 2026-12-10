@@ -10,7 +10,16 @@ public static class CarMapping
     {
         return new CarsListDto
         {
-            //mappning
+            Id = car.Id,
+            Year = car.Year,
+            Color = car.Color,
+            SalesPrice = car.SalesPrice,
+            Mileage = car.Mileage,
+            RegNumber = car.RegNumber,
+            Model = car.Model.ModelName,
+            FuelType = car.FuelType!.Name,
+            CarType = car.CarType!.Name,
+            Manufacturer = car.Model.Manufacturer.ManufacturerName,
         };
     }
 }

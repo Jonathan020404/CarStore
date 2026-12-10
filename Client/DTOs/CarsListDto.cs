@@ -5,20 +5,14 @@ namespace Client.DTOs;
 
 public class CarsListDto
 {
+    public int Id { get; set; }
     public int Year { get; set; }
-    public required string Color { get; set; }
+    public string? Color { get; set; }
     public double SalesPrice { get; set; }
-    public int Milage { get; set; }
-    public required string RegNumber { get; set; }
-    public int Doors { get; set; }
-    public bool WinterTyres { get; set; }
-    public int ModelId { get; set; }
-    public int FuelTypeId { get; set; }
-    public int CarTypeId { get; set; }
-    public int TransactionId { get; set; }
-    public required string Model { get; set; }
-    public required string FuelType { get; set; }
-    public required string CarType { get; set; }
-    public required string Transaction { get; set; }
-    public required string Manifacturer { get; set; }
+    public int Mileage { get; set; }
+    public string? RegNumber { get; set; }
+    public string? Model { get; set; }
+    public string? FuelType { get; set; }
+    public string? CarType { get; set; }
+    public string? Manufacturer { get; set; }
 }
